@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUA-LEARN — Modelando mundos</title>
+<meta name="description" content="Material de estudo sobre Lua e Luau: história, tutoriais e referências.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})()</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="bar">
+  <a class="logo" href="index.html" aria-label="LUA-LEARN — início"><img src="img/logo.jpg" alt="Logo LUAU" width="162" height="46"></a>
+  <nav id="nav" aria-label="Principal"><a href="historia.html">História</a><a href="index.html#tutoriais" aria-current="page">Tutoriais</a><a href="calendario.html">Calendário</a><a href="referencias.html">Referências</a></nav>
+  <div class="tools">
+    <a class="btn-projetos" href="https://github.com/PH0S0/LUAU-LEARNING" target="_blank" rel="noopener noreferrer">Projetos</a>
+    <button class="icon-btn theme" type="button" aria-label="Alternar tema claro e escuro" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="conteudo" class="page"><div class="wrap">
+<div class="page-head"><h1>Modelando seus próprios mundos pelo Roblox Studio:</h1></div>
+<div class="leitura">
+<h2>1. O que é o Roblox Studio?</h2>
+
+<p>
+    O Roblox Studio é a ferramenta oficial utilizada para criar
+    jogos e experiências dentro do Roblox. Com ele, você pode
+    construir mapas, criar cenários, adicionar objetos e programar
+    interações usando a linguagem Luau.
+</p>
+
+<h2>2. Conhecendo a interface</h2>
+
+<p>
+    Antes de começar a construir, é importante conhecer algumas
+    partes da interface do Roblox Studio:
+</p>
+
+<ul>
+    <li>
+        <strong>Viewport:</strong> é a área principal onde você
+        visualiza e constrói seu mundo.
+    </li>
+    <li>
+        <strong>Explorer:</strong> mostra os objetos que existem
+        no seu projeto, organizados em uma hierarquia.
+    </li>
+    <li>
+        <strong>Properties:</strong> permite alterar as
+        características do objeto selecionado.
+    </li>
+    <li>
+        <strong>Toolbox:</strong> oferece modelos, imagens,
+        sons e outros recursos que podem ser usados no projeto.
+    </li>
+</ul>
+
+<p>
+    Se alguma dessas janelas não estiver aparecendo, procure
+    as opções correspondentes na aba View (Exibir).
+</p>
+
+<h2>3. Criando seu primeiro projeto</h2>
+
+<p>
+    Abra o Roblox Studio e siga estes passos:
+</p>
+
+<ol>
+    <li>Crie um novo projeto usando o modelo Baseplate.</li>
+    <li>Espere o cenário inicial carregar.</li>
+    <li>Observe a plataforma e a área de construção.</li>
+    <li>Salve seu projeto com um nome de sua escolha.</li>
+</ol>
+
+<p>
+    O modelo Baseplate é um bom ponto de partida porque oferece
+    uma plataforma simples para você construir seu primeiro mapa.
+</p>
+
+<h2>4. Adicionando seu primeiro objeto</h2>
+
+<p>
+    No Roblox Studio, os objetos básicos usados para construir
+    cenários são chamados de Parts (peças).
+</p>
+
+<ol>
+    <li>Abra a aba Home ou Model.</li>
+    <li>Procure a opção Part e insira um bloco.</li>
+    <li>Selecione o bloco na área de construção.</li>
+    <li>Use as ferramentas de transformação para modificá-lo.</li>
+</ol>
+
+<p>
+    As ferramentas principais são:
+</p>
+
+<ul>
+    <li><strong>Move:</strong> movimenta o objeto.</li>
+    <li><strong>Scale:</strong> altera o tamanho do objeto.</li>
+    <li><strong>Rotate:</strong> gira o objeto.</li>
+</ul>
+
+<p>
+    Experimente mover, aumentar e girar seu bloco.
+    Assim você começa a entender como posicionar objetos no cenário.
+</p>
+
+<h2>5. Mudando a aparência dos objetos</h2>
+
+<p>
+    Você pode personalizar suas peças para deixar o mundo
+    com a aparência que deseja.
+</p>
+
+<ol>
+    <li>Selecione uma peça.</li>
+    <li>Abra a janela Properties.</li>
+    <li>Procure a propriedade Color para mudar a cor.</li>
+    <li>Experimente alterar o Material para mudar a superfície.</li>
+    <li>Modifique Size para ajustar as dimensões.</li>
+</ol>
+
+<p>
+    Por exemplo, você pode usar peças verdes para criar grama,
+    peças cinzas para construir pedras e peças marrons para
+    representar madeira.
+</p>
+
+<h2>6. Construindo um pequeno cenário</h2>
+
+<p>
+    Agora vamos juntar o que aprendemos para criar um cenário simples.
+</p>
+
+<ol>
+    <li>Use uma peça grande como base do terreno.</li>
+    <li>Adicione blocos menores para formar um caminho.</li>
+    <li>Crie paredes usando peças altas e finas.</li>
+    <li>Use blocos de diferentes cores para decorar o ambiente.</li>
+    <li>Organize os objetos para que o cenário fique interessante.</li>
+</ol>
+
+<p>
+    Uma dica importante é ativar Anchored nas peças que não devem
+    cair ou sofrer influência da física. Você encontra essa
+    propriedade na janela Properties.
+</p>
+
+<h2>7. O que são Anchored e CanCollide?</h2>
+
+<p>
+    Duas propriedades importantes para quem está começando são:
+</p>
+
+<ul>
+    <li>
+        <strong>Anchored:</strong> quando ativada, mantém a peça
+        fixa no lugar, impedindo que a física a movimente.
+    </li>
+    <li>
+        <strong>CanCollide:</strong> quando ativada, permite que
+        personagens e outros objetos colidam com a peça.
+    </li>
+</ul>
+
+<p>
+    Por exemplo, uma plataforma normalmente precisa de Anchored
+    ativado e CanCollide ativado para que o jogador consiga ficar
+    em cima dela sem que ela caia.
+</p>
+
+<h2>8. Organizando seus objetos</h2>
+
+<p>
+    Quando seu mapa começa a ficar maior, organizar os objetos
+    se torna essencial.
+</p>
+
+<p>
+    No Explorer, você pode renomear peças para identificar
+    facilmente o que cada uma representa. Em vez de deixar
+    vários objetos com o nome Part, use nomes como:
+</p>
+
+<ul>
+    <li>PlataformaPrincipal</li>
+    <li>ParedeCastelo</li>
+    <li>CaminhoPedra</li>
+    <li>ArvorePrincipal</li>
+</ul>
+
+<p>
+    Também é possível agrupar objetos relacionados para facilitar
+    a organização do projeto.
+</p>
+
+<h2>9. Testando seu mundo</h2>
+
+<p>
+    Depois de construir uma parte do cenário, teste se tudo
+    funciona como esperado.
+</p>
+
+<ol>
+    <li>Clique em Play para iniciar uma sessão de teste.</li>
+    <li>Observe como o personagem se movimenta pelo cenário.</li>
+    <li>Verifique se as plataformas estão posicionadas corretamente.</li>
+    <li>Use Stop para encerrar o teste e voltar à edição.</li>
+</ol>
+
+<p>
+    Testar frequentemente ajuda a encontrar problemas antes
+    que o mapa fique muito grande.
+</p>
+
+<h2>10. Desafio para praticar</h2>
+
+<p>
+    Agora é sua vez de criar! Seu desafio é construir uma pequena
+    ilha no Roblox Studio contendo:
+</p>
+
+<ul>
+    <li>Um terreno principal.</li>
+    <li>Um caminho feito com várias peças.</li>
+    <li>Uma construção simples, como uma casa ou torre.</li>
+    <li>Uma área decorada com cores e materiais diferentes.</li>
+    <li>Plataformas fixas para o personagem poder caminhar.</li>
+</ul>
+
+<p>
+    Tente fazer tudo sem copiar um mapa pronto. O objetivo é
+    aprender a usar as ferramentas e descobrir como cada peça
+    pode contribuir para a construção do cenário.
+</p>
+
+<h2>Próximos passos</h2>
+
+<p>
+    Depois de dominar a construção básica, você pode aprender
+    a criar terrenos com a ferramenta Terrain Editor, utilizar
+    modelos e iluminação, criar ambientes interiores e estudar
+    Luau para adicionar portas, armadilhas, itens coletáveis
+    e outras interações ao seu mundo.
+</p>
+</div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+  <p>Projeto feito por:<br>
+      - Artur Guilherme<br>
+      - Pedro Oliveira<br>
+      - Henrique Damião<br>
+      - David Costa</p>
+  <div class="culto"><img src="img/culto-logo.png" alt="Logo Culto à Ciência" width="64" height="64"><span>Culto à Ciência</span></div>
+</div></footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

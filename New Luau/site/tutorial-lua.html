@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUA-LEARN — Linguagem Lua</title>
+<meta name="description" content="Material de estudo sobre Lua e Luau: história, tutoriais e referências.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})()</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="bar">
+  <a class="logo" href="index.html" aria-label="LUA-LEARN — início"><img src="img/logo.jpg" alt="Logo LUAU" width="162" height="46"></a>
+  <nav id="nav" aria-label="Principal"><a href="historia.html">História</a><a href="index.html#tutoriais" aria-current="page">Tutoriais</a><a href="calendario.html">Calendário</a><a href="referencias.html">Referências</a></nav>
+  <div class="tools">
+    <a class="btn-projetos" href="https://github.com/PH0S0/LUAU-LEARNING" target="_blank" rel="noopener noreferrer">Projetos</a>
+    <button class="icon-btn theme" type="button" aria-label="Alternar tema claro e escuro" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="conteudo" class="page"><div class="wrap">
+<div class="page-head"><h1>Programando seus próprios jogos em Lua/Luau:</h1></div>
+<div class="leitura">
+<h2>1. O que é Lua/Luau?</h2>
+
+                <p>
+                    Lua é uma linguagem de programação leve e simples de aprender.
+                    Luau é uma versão baseada em Lua, utilizada principalmente no Roblox.
+                    Neste tutorial, vamos aprender os conceitos básicos das duas.
+                </p>
+
+                <h2>2. Seu primeiro código</h2>
+
+                <p>
+                    Para começar, vamos mostrar uma mensagem na tela usando
+                    <strong>print()</strong>.
+                </p>
+
+                <pre><code>print("Olá, mundo!")</code></pre>
+
+                <p>O resultado será:</p>
+
+                <pre><code>Olá, mundo!</code></pre>
+
+                <p>
+                    A função <strong>print()</strong> serve para exibir mensagens
+                    ou valores. O texto fica entre aspas.
+                </p>
+
+                <h2>3. Variáveis: guardando informações</h2>
+
+                <p>
+                    Uma variável funciona como uma caixa onde guardamos um valor
+                    para usar depois.
+                </p>
+
+                <pre><code>local nome = "Henrique"
+local idade = 17
+
+print(nome)
+print(idade)</code></pre>
+
+                <p>
+                    Usamos <strong>local</strong> para criar uma variável local.
+                    O sinal <strong>=</strong> atribui um valor a ela.
+                    Você pode trocar o nome e a idade pelos seus próprios valores.
+                </p>
+
+                <h2>4. Tipos de dados</h2>
+
+                <p>
+                    Existem diferentes tipos de informação que podemos guardar:
+                </p>
+
+                <pre><code>local nome = "Ana"       -- Texto (string)
+local idade = 18         -- Número
+local jogando = true     -- Verdadeiro ou falso (boolean)
+
+print(nome)
+print(idade)
+print(jogando)</code></pre>
+
+                <p>
+                    Textos usam aspas, números não precisam delas e valores
+                    booleanos podem ser <strong>true</strong> ou <strong>false</strong>.
+                </p>
+
+                <h2>5. Tomando decisões com if</h2>
+
+                <p>
+                    O <strong>if</strong> permite executar um código somente quando
+                    uma condição é verdadeira.
+                </p>
+
+                <pre><code>local idade = 18
+
+if idade >= 18 then
+    print("Maior de idade")
+else
+    print("Menor de idade")
+end</code></pre>
+
+                <p>
+                    Se a condição for verdadeira, o primeiro bloco será executado.
+                    Caso contrário, será executado o bloco do <strong>else</strong>.
+                    O <strong>end</strong> encerra a estrutura.
+                </p>
+
+                <h2>6. Repetindo ações com loops</h2>
+
+                <p>
+                    Os loops permitem repetir uma ação sem precisar escrever
+                    o mesmo código várias vezes.
+                </p>
+
+                <pre><code>for i = 1, 5 do
+    print("Número:", i)
+end</code></pre>
+
+                <p>
+                    Esse código mostra os números de 1 até 5.
+                    A variável <strong>i</strong> muda a cada repetição.
+                </p>
+
+                <h2>7. Criando funções</h2>
+
+                <p>
+                    Uma função reúne instruções que podemos executar sempre
+                    que precisarmos.
+                </p>
+
+                <pre><code>local function cumprimentar(nome)
+    print("Olá, " .. nome .. "!")
+end
+
+cumprimentar("Ana")
+cumprimentar("Pedro")</code></pre>
+
+                <p>
+                    O símbolo <strong>..</strong> junta textos.
+                    Nesse exemplo, a função recebe um nome e mostra uma saudação.
+                </p>
+
+                <h2>8. Desafio para praticar</h2>
+
+                <p>
+                    Agora é sua vez! Tente criar um programa que guarde o nome
+                    de um personagem, sua vida e mostre se ele ainda está vivo.
+                </p>
+
+                <pre><code>local personagem = "Guerreiro"
+local vida = 100
+
+if vida > 0 then
+    print(personagem .. " está vivo!")
+else
+    print(personagem .. " foi derrotado!")
+end</code></pre>
+
+                <p>
+                    <strong>Dica:</strong> altere o valor de <strong>vida</strong>
+                    para 0 e execute o código novamente para observar a diferença.
+                </p>
+
+                <h2>Próximos passos</h2>
+
+                <p>
+                    Depois de aprender esses conceitos, você pode estudar tabelas,
+                    while, operadores, eventos e criação de scripts no Roblox Studio.
+                    Pratique modificando os exemplos e criando pequenos programas.
+                </p>
+</div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+  <p>Projeto feito por:<br>
+      - Artur Guilherme<br>
+      - Pedro Oliveira<br>
+      - Henrique Damião<br>
+      - David Costa</p>
+  <div class="culto"><img src="img/culto-logo.png" alt="Logo Culto à Ciência" width="64" height="64"><span>Culto à Ciência</span></div>
+</div></footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
